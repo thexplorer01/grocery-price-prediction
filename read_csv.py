@@ -23,7 +23,7 @@ plt.figure(figsize=(10, 6))  # Set figure size
 
 for i, item in enumerate(items):
     item_prices = [p[i] for p in prices]
-    plt.plot(weeks, item_prices, marker='o', color=colors[i], label=item, linewidth=2)
+    plt.plot(weeks, item_prices, marker='o', color=colors[i % len(colors)], label=item, linewidth=2)
 
 plt.title('Grocery Price Prediction', fontsize=16)
 plt.xlabel('Weeks', fontsize=14)
